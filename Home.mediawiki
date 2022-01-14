@@ -1,7 +1,5 @@
 Welcome to the Yue_Zhou wiki!
 
-_TOC_
-
 = ABOUT =
 Name: Yue Zhou
 
