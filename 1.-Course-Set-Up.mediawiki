@@ -36,6 +36,7 @@ docker run -e PASSWORD=changeit --rm \
   -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
   risserlin/bcb420-base-image:winter2022
 </pre>
+* In web browser, go to "localhost:8787" to open Rstudio in Docker.
 
 == Conclusion and Outlook ==
 * become familiarized with Docker.
