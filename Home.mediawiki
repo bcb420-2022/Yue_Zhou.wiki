@@ -8,9 +8,7 @@ E-mail: wilkins.zhou@mail.utoronto.ca
 Program: Bioinformatics and Computational Biology Spec.
 
 = JOURNAL =
-;Course Set up
-    * account_set_up
-    * docker_set_up
+== Account Set up ==
 
 
 = ASSIGNMENT =
