@@ -9,7 +9,9 @@ Program: Bioinformatics and Computational Biology Spec.
 
 
 = JOURNAL =
- 1. Account Set up
+# [[1.-Course-Set-Up | Course Set Up]]
+## [[1.-Course-Set-Up#11_Account_Set_Up  | Account Set Up ]]
+## [[1.-Course-Set-Up#12_Docker_Set_Up | Docker Set Up]]
 
 
 = ASSIGNMENT =
