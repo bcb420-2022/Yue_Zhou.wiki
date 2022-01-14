@@ -15,3 +15,27 @@ Date started: 2022-01-14; completed: 2022-01-14
 
 == Conclusion and Outlook ==
 * Finished wiki and repo account setup. Now I can submit and edit all my assessments here.
+
+
+
+
+
+= 1.2 Docker Set Up =
+
+== Objective ==
+* Set up the docker
+
+Time estimated: 1 h; taken 2.5 h; <br/>
+Date started: 2022-01-14; completed: 2022-01-14
+
+== Progress ==
+* Download and install the Docker
+* Pull the course docker image with the following command
+<pre>
+docker run -e PASSWORD=changeit --rm \
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2022
+</pre>
+
+== Conclusion and Outlook ==
+* become familiarized with Docker.
