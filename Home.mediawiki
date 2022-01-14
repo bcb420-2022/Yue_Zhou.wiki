@@ -4,11 +4,14 @@ _TOC_
 
 = ABOUT =
 Name: Yue Zhou
+
 E-mail: wilkins.zhou@mail.utoronto.ca
+
 Program: Bioinformatics and Computational Biology Spec.
 
+
 = JOURNAL =
-== Account Set up ==
+ 1. Account Set up
 
 
 = ASSIGNMENT =
